@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Smart Task Manager</title>
+        <link rel="stylesheet" href="style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    </head>
+    <body>
+        <div class="glass-container">
+            <header>
+                <h1>SMART TASK MANAGER</h1>
+                <p>Organize your tasks efficiently with our Smart Task Manager.</p>
+            </header>
+            <div class="dashboard-stats">
+    <div class="chart-container" style="width: 450px; height: 260px; margin: 0 auto;">
+        <canvas id="analyticsChart"></canvas>
+    </div>
+    <div class="welcome-text" style="text-align: center; margin-top: 20px;">
+        <h3>Task Overview</h3>
+        <p>You have <span id="totalCount">0</span> active tasks across 4 categories.</p>
+    </div>
+</div>
+
+            <div class="features" style="top: 10px; margin: 10px; display: flex; justify-content: center; gap: 10px;">
+
+
+                <input type="text" id="taskInput" placeholder="Enter a new task" style="width: 300px;">
+                <select id="prioritySelect" style="width: 250px;">
+                    <option value="q1">🔥Urgent & Important</option>
+                    <option value="q2">📅Schedule</option>
+                    <option value="q3">📤Delegate</option>
+                    <option value="q4">🗑️Eliminate</option>
+                </select>
+                <button style="width: 100px;" onclick="addTask()">Add Task</button>
+            </div>
+
+            <div class="matrix-grid" style="top: 50px; border-radius: 16px; margin:10px">
+
+                <div class="q1" id="q1" style="border-radius: 16px; height: 180px; width: 100%;">
+                    <h3 style="margin:10px;">DO FIRST</h3>
+                    <ul class="task-list"></ul>
+                </div>
+
+                <div class="q2" id="q2" style="border-radius: 16px;height: 180px;">
+                    <h3 style="margin:10px">Schedule</h3>
+                    <ul class="task-list"></ul>
+                </div>
+
+                <div class="q3" id="q3" style="border-radius: 16px;  height: 180px;">
+                    <h3 style="margin:10px" >Delegate</h3>
+                    <ul class="task-list"></ul>
+                </div>
+
+                <div class="q4" id="q4" style="border-radius: 16px; height: 180px;">
+                    <h3 style="margin:10px">Eliminate</h3>
+                    <ul class="task-list"></ul>
+                </div> 
+            </div>
+        </div>
+        <script src="script.js"></script>
+        <!-- <script src="main.js"></script> -->
+    </body>
+</html>
+
+
